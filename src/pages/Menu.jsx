@@ -181,6 +181,7 @@ export default function Menu() {
             className="w-[100px] md:w-[120px] lg:w-[150px] absolute -top-4 lg:top-[5%] left-5 lg:left-[15%] z-3"
             src={rocket}
             alt="Best Momo Shop in Bangalore"
+            loading='lazy'
             animate={{
               y: [0, -15, 0], // floating up & down
               rotate: [-2, 2, -2], // slight tilt
@@ -197,6 +198,7 @@ export default function Menu() {
             className="w-[100px] md:w-[120px] lg:w-[150px] absolute bottom-0 lg:-bottom-12 right-5 lg:right-[15%] rotate-y-180 z-3"
             src={rocket}
             alt="Best Momo Shop in Bangalore"
+            loading='lazy'
             animate={{
               y: [0, 15, 0], // floating opposite direction
               rotateZ: [-2, 2, -2],
@@ -263,6 +265,7 @@ export default function Menu() {
                     className="w-full -translate-y-20 object-cover rounded-[50%] p-1 shadow-xl transition-all duration-500 hover:-translate-y-24"
                     src={momo?.image}
                     alt={`The Momo Lab Bangalore - ${momo?.title}`}
+                    loading='lazy'
                   />
                   <h4 className="text-center -translate-y-14 text-yellow-600 csm-ft-primary text-xl">
                     {momo?.title}
@@ -297,6 +300,7 @@ export default function Menu() {
                     className="w-full -translate-y-20 object-cover rounded-[50%] p-1 shadow-xl transition-all duration-500 hover:-translate-y-24"
                     src={momo?.image}
                     alt={`The Momo Lab Bangalore - ${momo?.title}`}
+                    loading='lazy'
                   />
                   <h4 className="text-center -translate-y-14 text-yellow-600 csm-ft-primary text-xl">
                     {momo?.title}
@@ -331,6 +335,7 @@ export default function Menu() {
                     className="w-full -translate-y-20 object-cover rounded-[50%] p-1 shadow-xl transition-all duration-500 hover:-translate-y-24"
                     src={momo?.image}
                     alt={`The Momo Lab Bangalore - ${momo?.title}`}
+                    loading='lazy'
                   />
                   <h4 className="text-center -translate-y-14 text-yellow-600 csm-ft-primary text-xl">
                     {momo?.title}
@@ -349,6 +354,7 @@ export default function Menu() {
               className="col-span-1 w-[70%] sm:w-[60%]"
               src={hungryMomo}
               alt="Feel Hungry Order now on The Momo Lab"
+              loading='lazy'
               animate={{
                 translateX:[-2,4,-2],
                 scale: [1, 1.02, 1], // zoom in & out

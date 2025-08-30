@@ -1,7 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
-import HeroVideo from "../../assets/hero.mp4";
+import HeroVideo from "../../assets/hero.webm";
 
 export default function Hero() {
   const navigate = useNavigate();

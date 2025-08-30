@@ -119,6 +119,7 @@ export default function OurBranches() {
                             className="col-span-1 w-[70%] sm:w-[60%]"
                             src={momoDelivery}
                             alt="Feel Hungry Order now on The Momo Lab"
+                            loading='lazy'
                             animate={{
                                 translateX:[-15,15,-15]
                              }} // move to off-screen right

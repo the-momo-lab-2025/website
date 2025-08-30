@@ -387,6 +387,7 @@ export default function Franchise() {
                             className="col-span-1 w-[70%] sm:w-[60%] rotate-y-180"
                             src={heyMomo}
                             alt="Feel Hungry Order now on The Momo Lab"
+                            loading='lazy'
                             animate={{
                                 rotateY: [180,180,180,180,180,180,180], // gentle left-hand shake
                                 rotateZ:[5,0,5,0,5,0,5]

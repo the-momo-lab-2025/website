@@ -29,6 +29,7 @@ export default function Menu() {
               src={tandoori}
               alt="Tandoori Momos"
               className="w-full h-64 object-cover"
+              loading='lazy'
             />
             <div className="p-5 text-center">
               <h3 className="text-2xl font-semibold csm-ft-primary text-red-500 text-shadow-xs text-shadow-yellow-300">
@@ -44,6 +45,7 @@ export default function Menu() {
               src={steamed}
               alt="Steamed Momos"
               className="w-full h-64 object-cover"
+              loading='lazy'
             />
             <div className="p-5 text-center">
               <h3 className="text-2xl font-semibold csm-ft-primary text-red-500 text-shadow-xs text-shadow-yellow-300">
@@ -59,6 +61,7 @@ export default function Menu() {
               src={drink}
               alt="Soft Drinks"
               className="w-full h-64 object-cover"
+              loading='lazy'
             />
             <div className="p-5 text-center">
               <h3 className="text-2xl font-semibold csm-ft-primary text-red-500 text-shadow-xs text-shadow-yellow-300">

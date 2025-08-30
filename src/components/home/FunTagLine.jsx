@@ -12,6 +12,7 @@ export default function FunTagLine() {
         className="h-[150px] lg:h-full absolute bottom-16 lg:top-0 left-3 lg:left-12"
         src={momo}
         alt="best momos in bangalore"
+        loading='lazy'
         animate={{
           scale: [1, 1.03, 1], // zoom in/out slightly
           rotate: [-2, 0, -2], // small shake

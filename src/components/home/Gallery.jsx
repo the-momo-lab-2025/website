@@ -27,7 +27,7 @@ export default function Gallery() {
             {
                     images?.map((images,index)=>{
                         return(
-                            <img className='h-fit rounded-xl break-inside-avoid w-full mb-4' key={index} src={images} alt='The Momo Lab - Bangalore' />
+                            <img className='h-fit rounded-xl break-inside-avoid w-full mb-4' loading='lazy' key={index} src={images} alt='The Momo Lab - Bangalore' />
                         )
                     })
                 }

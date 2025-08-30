@@ -5,7 +5,7 @@ export default function NotFound() {
   return (
     <div className="flex flex-col items-center justify-center min-h-screen bg-gradient-to-b from-orange-50 to-orange-100 text-center p-6">
       
-      <img className="w-32" src={Momo} alt="the momo lab best momo shop in bangalore"/>
+      <img className="w-32" loading='lazy' src={Momo} alt="the momo lab best momo shop in bangalore"/>
 
       {/* Heading */}
       <h1 className="text-4xl csm-ft-primary font-bold text-orange-700 mb-4">

@@ -34,6 +34,7 @@ export default function Header() {
             src={Logo}
             alt="The Momo Lab"
             className="h-24 lg:h-28 w-auto"
+            loading='lazy'
           />
         </Link>
       </motion.div>

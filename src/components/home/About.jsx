@@ -36,6 +36,7 @@ export default function About() {
           <div className="flex justify-center">
             <motion.img
               src={momo}
+              loading='lazy'
               alt="The Momo Lab - HSR Layout, Bangalore"
               className="rounded-2xl max-w-3xs lg:max-w-xs"
               animate={{ y: [0, -10, 0] }} // bounce effect
