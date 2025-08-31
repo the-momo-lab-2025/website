@@ -40,10 +40,10 @@ export default function Hero() {
             transition-all duration-500 ease-in-out
             hover:scale-105 hover:bg-[#c00] hover:shadow-md hover:shadow-yellow-400/50 cursor-pointer"
           onClick={() => {
-            navigate("/menu");
+            window.open('https://wa.link/m2bwah', '_blank')
           }}
         >
-          View Menu
+          Order Now
         </button>
       </div>
     </motion.section>

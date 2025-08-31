@@ -34,7 +34,7 @@ export default function Header() {
             src={Logo}
             alt="The Momo Lab"
             className="h-24 lg:h-28 w-auto"
-            loading='lazy'
+            loading="lazy"
           />
         </Link>
       </motion.div>
@@ -84,7 +84,7 @@ export default function Header() {
         </motion.div>
 
         {/* Top bar */}
-        <div className="flex items-center justify-between px-6 py-3 md:px-12">
+        <div className="flex items-center justify-between gap-6 py-3 md:px-12">
           {/* Center Nav */}
           <motion.nav
             initial={{ opacity: 0 }}
@@ -102,8 +102,7 @@ export default function Header() {
                 <NavLink
                   to={link.to}
                   className={({ isActive }) =>
-                    `text-white transition-all duration-500 hover:text-yellow-300 csm-ft-secondary text-shadow-xs text-shadow-black ${
-                      isActive ? "text-yellow-300" : ""
+                    `text-white transition-all duration-500 hover:text-yellow-300 csm-ft-secondary text-shadow-xs text-shadow-black ${isActive ? "text-yellow-300" : ""
                     }`
                   }
                 >
@@ -112,6 +111,17 @@ export default function Header() {
               </motion.div>
             ))}
           </motion.nav>
+          <button
+            className="md:mt-6 inline-flex py-2 px-4 csm-ft-secondary text-sm text-white font-medium justify-center items-center gap-[5px] 
+            rounded-[10px_10px_20px_20px] border-[3px] border-[#FF0] bg-red-700
+            transition-all duration-500 ease-in-out
+            hover:scale-105 hover:bg-[#c00] hover:shadow-md hover:shadow-yellow-400/50 cursor-pointer"
+            onClick={() => {
+              window.open('https://wa.link/m2bwah', '_blank')
+            }}
+          >
+            Order Now
+          </button>
 
           {/* Mobile Hamburger */}
           <button
@@ -143,8 +153,7 @@ export default function Header() {
                   <NavLink
                     to={link.to}
                     className={({ isActive }) =>
-                      `text-white text-lg transition-all duration-500 hover:text-yellow-300 csm-ft-secondary text-shadow-xs text-shadow-black ${
-                        isActive ? "text-yellow-300" : ""
+                      `text-white text-lg transition-all duration-500 hover:text-yellow-300 csm-ft-secondary text-shadow-xs text-shadow-black ${isActive ? "text-yellow-300" : ""
                       }`
                     }
                     onClick={() => setOpen(false)} // close menu when clicked
