@@ -50,15 +50,9 @@ export default function Footer() {
             transition={{ type: "spring", stiffness: 200 }}
           />
         </Link>
-        <h3 className="text-3xl csm-ft-primary text-yellow-300 my-2">
+        <h3 className="text-3xl csm-ft-primary text-yellow-300 my-2 mb-4">
           The Momo Lab <sup>&reg;</sup>
         </h3>
-        <p className="text-sm lg:text-base text-center my-3 csm-ft-secondary text-white">
-          The Momo Lab – Bangalore’s favorite momo shop, serving fresh steamed,
-          fried, and tandoori momos across HSR Layout, Koramangala, Brookefield,
-          and more. Order online for quick delivery or visit us for the best
-          momos in town.
-        </p>
       </motion.div>
 
       {/* Links & Socials */}
@@ -136,17 +130,6 @@ export default function Footer() {
       <motion.div className="pb-4" variants={fadeUp}>
         <p className="text-xs text-center csm-ft-secondary text-white">
           All rights reserved &copy; {new Date()?.getFullYear()} - The Momo Lab
-        </p>
-        <p className="text-xs text-center csm-ft-secondary text-yellow-300 my-2">
-          🍜 Crafted by{" "}
-          <a
-            href="https://www.linkedin.com/in/balaharisankar"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            balaharisankar
-          </a>{" "}
-          with endless plates of momos
         </p>
 
       </motion.div>

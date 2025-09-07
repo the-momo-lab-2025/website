@@ -406,7 +406,7 @@ export default function Franchise() {
                             Why wait to dream?
                         </h1>
                         <p className="text-center csm-ft-secondary text-lg my-4">
-                            Join the momo movement today! Your future is looking tasty.”
+                            Join the momo movement today! Your future is looking tasty.
                         </p>
                         <button
                             className="my-3 inline-flex py-2 px-8 csm-ft-secondary text-white font-medium justify-center items-center gap-[10px] 

@@ -1,10 +1,13 @@
-import React from "react";
+import React, { useState } from "react";
 import { Outlet, NavLink } from "react-router-dom";
-import { FaFire, FaWhatsapp } from "react-icons/fa";
+import { FaWhatsapp } from "react-icons/fa";
 import Header from "./components/Header";
 import "./App.css";
 import Footer from "./components/Footer";
+import StoreLocator from "./components/StoreLocator";
+import { HiOutlineLocationMarker } from "react-icons/hi";
 export default function App() {
+  const[openModal,setOpenModal]=useState(false);
   return (
     <div className="app">
       <Header />
@@ -20,7 +23,17 @@ export default function App() {
       >
         <FaWhatsapp size={28} />
       </a>
+      <p
+        title="Store Locator"
+        className="z-10 fixed bottom-22 right-6 bg-orange-500 text-white p-3 rounded-full shadow-lg hover:scale-110 transition-transform"
+        onClick={()=>{
+          setOpenModal(true)
+        }}
+      >
+        <HiOutlineLocationMarker size={28} />
+      </p>
       <Footer />
+      <StoreLocator open={openModal} setOpen={setOpenModal} />
     </div>
   );
 }

@@ -194,10 +194,10 @@ const ContactUs = () => {
             <p className="font-medium csm-ft-secondary my-3">
               Email:{" "}
               <a
-                href="mailto:themomolabhsr@gmail.com"
+                href="mailto:themomolab2021@gmail.com"
                 className="text-red-500 hover:underline"
               >
-                themomolabhsr@gmail.com
+                themomolab2021@gmail.com
               </a>
             </p>
             <p className="font-medium csm-ft-secondary my-3">

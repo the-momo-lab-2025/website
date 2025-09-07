@@ -1,12 +1,15 @@
-import React from 'react'
+import React, { useState } from 'react'
 import Bg from '../assets/bangalore.png';
 import momoDelivery from '../assets/momo-delivery.png'
 import { branches } from '../assets/data'
+import OrderOptionModal from '../components/OrderOptionModal'
 
 import { Helmet } from "react-helmet";
 import { motion } from 'framer-motion';
 
 export default function OurBranches() {
+
+    const[openModal,setOpenModal]=useState(false);
 
     React.useEffect(() => {
         const element = document.getElementById("branches"); // replace with your id
@@ -62,7 +65,7 @@ export default function OurBranches() {
 
             <div className="pt-32 pb-16">
                 <div
-                    className="h-[90vh] lg:h-[70vh] relative bg-cover bg-center rounded-xl"
+                    className="h-[90vh] lg:h-[60vh] relative bg-cover bg-center rounded-xl"
                     style={{ backgroundImage: `url(${Bg})` }}
                 >
                     <motion.div
@@ -107,7 +110,13 @@ export default function OurBranches() {
                                     <a className='csm-ft-secondary' href={branch?.link} target='_blank' rel='norefferer' >
                                         <span className='py-4 leading-relaxed' >{branch?.address}</span>
                                     </a>
-                                    <p className='w-fit px-4 py-2 rounded-3xl csm-ft-secondary text-white text-sm border-3 border-yellow-300 my-4 bg-red-700' >{branch?.status}</p>
+                                    <p className='w-fit px-4 py-2 rounded-3xl csm-ft-secondary text-white text-sm border-3 border-yellow-300 my-4 bg-red-700 cursor-pointer' onClick={()=>{
+                                        if(branch?.status=="Opened")
+                                            window.open(branch?.link,'_blank')
+                                    }} >{
+                                        branch?.status=="Opened"?
+                                        "Directions to the Outlet":"Closed"
+                                    }</p>
                                 </div>
                             )
                         })
@@ -133,7 +142,7 @@ export default function OurBranches() {
                     </div>
                     <div className="col-span-1 md:col-span-2 lg:col-span-3 flex flex-col items-center justify-center ">
                         <h1 className="csm-ft-primary text-center text-3xl text-red-600">
-                            Can’t Make it to a Branch?
+                            Can’t Make it to a Outlet?
                         </h1>
                         <p className="text-center csm-ft-secondary text-lg my-4">
                             Order online and get steaming hot momos delivered straight to your door
@@ -144,7 +153,7 @@ export default function OurBranches() {
                             transition-all duration-500 ease-in-out
                             hover:scale-105 hover:bg-[#c00] hover:shadow-md hover:shadow-yellow-400/50 cursor-pointer"
                             onClick={() => {
-                                window.open('https://wa.link/m2bwah', '_blank')
+                                setOpenModal(true)
                             }}
                         >
                             Order Now
@@ -152,6 +161,7 @@ export default function OurBranches() {
                     </div>
                 </div>
             </div>
+            <OrderOptionModal open={openModal} setOpen={setOpenModal} />
         </section>
     )
 }

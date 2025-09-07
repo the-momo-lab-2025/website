@@ -6,9 +6,12 @@ import { SiZomato, SiSwiggy } from "react-icons/si";
 import { MdOutlineRestaurantMenu } from "react-icons/md";
 import { HiOutlineMenuAlt3 } from "react-icons/hi";
 import { motion, AnimatePresence } from "framer-motion";
+import OrderOptionsModal from "./OrderOptionModal";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+
+  const[openModal,setOpenModal]=useState(false);
 
   const navLinks = [
     { label: "Home", to: "/" },
@@ -117,7 +120,7 @@ export default function Header() {
             transition-all duration-500 ease-in-out
             hover:scale-105 hover:bg-[#c00] hover:shadow-md hover:shadow-yellow-400/50 cursor-pointer"
             onClick={() => {
-              window.open('https://wa.link/m2bwah', '_blank')
+              setOpenModal(true)
             }}
           >
             Order Now
@@ -217,6 +220,7 @@ export default function Header() {
           )}
         </AnimatePresence>
       </div>
+      <OrderOptionsModal open={openModal} setOpen={setOpenModal} />
     </motion.header>
   );
 }

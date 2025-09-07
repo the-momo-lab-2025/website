@@ -1,7 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
 import Bg from "../../assets/momo-pattern.png";
-import tandoori from "../../assets/thandoori.png";
+import tandoori from "../../assets/thandoori.jpeg";
 import steamed from "../../assets/steamed.png";
 import drink from "../../assets/drink.png";
 
@@ -24,7 +24,9 @@ export default function Menu() {
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
-          <div className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition">
+          <div className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition cursor-pointer select-none" onClick={()=>{
+            navigate('/menu#thandoori')
+          }}>
             <img
               src={tandoori}
               alt="Tandoori Momos"
@@ -40,7 +42,9 @@ export default function Menu() {
               </p>
             </div>
           </div>
-          <div className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition">
+          <div className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition cursor-pointer select-none" onClick={()=>{
+            navigate('/menu#steamed')
+          }}>
             <img
               src={steamed}
               alt="Steamed Momos"
@@ -56,7 +60,9 @@ export default function Menu() {
               </p>
             </div>
           </div>
-          <div className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition">
+          <div className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition cursor-pointer select-none" onClick={()=>{
+            navigate('/menu#drink')
+          }}>
             <img
               src={drink}
               alt="Soft Drinks"

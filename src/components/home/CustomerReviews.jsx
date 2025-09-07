@@ -1,40 +1,18 @@
 import React, { useEffect } from "react";
 import Bg from '../../assets/momo-pattern.png'
+import one from '../../assets/reviews/one.png'
+import two from '../../assets/reviews/two.png'
+import three from '../../assets/reviews/three.png'
+import four from '../../assets/reviews/four.png'
+import five from '../../assets/reviews/five.png'
+import six from '../../assets/reviews/six.png'
+import seven from '../../assets/reviews/seven.png'
 
 const reviews = [
-    {
-        stars: 5,
-        text: "The best momos I’ve had outside the Himalayas. Super fresh and flavorful!",
-        author: "Ananya",
-        location: "Indiranagar",
-    },
-    {
-        stars: 5,
-        text: "Love their Tandoori Momos. Always hot and perfectly spiced.",
-        author: "Rohan",
-        location: "Koramangala",
-    },
-    {
-        stars: 4,
-        text: "Late-night momo cravings solved! Fast delivery and amazing chutney.",
-        author: "Megha",
-        location: "Whitefield",
-    },
+    one,two,three,four,five,six,seven
 ];
 
 export default function CustomerReviews() {
-
-    const [current, setCurrent] = React.useState(0);
-
-    // Auto-rotate every 5 seconds
-    useEffect(() => {
-        const interval = setInterval(() => {
-            setCurrent((prev) => (prev + 1) % reviews.length);
-        }, 5000);
-        return () => clearInterval(interval);
-    }, []);
-
-    const review = reviews[current];
 
     return (
         <section className="py-8 bg-red-50 bg-contain" style={{ backgroundImage: `url(${Bg})` }}>
@@ -44,36 +22,14 @@ export default function CustomerReviews() {
                     What <span className="text-yellow-600" >Bangalore</span> Loves About Us
                 </h2>
             </div>
-            <div className="flex justify-center px-4 lg:px-8" >
-                <div className="min-w-full max-w-3xl bg-red-700 border-6 border-yellow-300 rounded-tr-4xl rounded-bl-4xl rounded-tl-[64px] rounded-br-[64px] p-8 transition-all duration-700">
-                    {/* Stars */}
-                    <div className="flex items-center justify-center gap-1 text-yellow-300 text-4xl mb-4">
-                        {"★".repeat(review.stars)}
-                    </div>
-
-                    {/* Review Text */}
-                    <p className="csm-ft-primary text-white text-xl text-center leading-relaxed mb-6">
-                        “ {review.text} ”
-                    </p>
-
-                    {/* Author */}
-                    <div className="text-right">
-                        <p className="font-semibold text-yellow-300">– {review.author}</p>
-                        <p className="text-sm text-white">{review.location}</p>
-                    </div>
-                </div>
-            </div>
-
-            {/* Dots Navigation */}
-            <div className="flex justify-center gap-2 mt-6">
-                {reviews.map((_, idx) => (
-                    <button
-                        key={idx}
-                        onClick={() => setCurrent(idx)}
-                        className={`h-3 w-3 rounded-full transition ${idx === current ? "bg-red-700" : "bg-gray-300"
-                            }`}
-                    />
-                ))}
+            <div className="columns-1 md:columns-2 px-4 lg:px-8" >
+                {
+                    reviews?.map((review,index)=>{
+                        return(
+                            <img className="my-3 rounded-2xl" key={index} src={review} alt="Best momo shop in bangalore | The momo lab"/>
+                        )
+                    })
+                }
             </div>
         </section>
     );
