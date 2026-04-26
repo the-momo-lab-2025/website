@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { NavLink, Link } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { NavLink, Link, useSearchParams } from "react-router-dom";
 import Logo from "../assets/logo.png";
 import { FaFacebook, FaInstagram } from "react-icons/fa";
 import { SiZomato, SiSwiggy } from "react-icons/si";
@@ -11,7 +11,15 @@ import OrderOptionsModal from "./OrderOptionModal";
 export default function Header() {
   const [open, setOpen] = useState(false);
 
+  const [params]=useSearchParams();
+
   const[openModal,setOpenModal]=useState(false);
+
+  useEffect(()=>{
+    if(params&&params?.get('orderNow')&&params?.get('orderNow')=='true'){
+      setOpenModal(true)
+    }
+  },[params])
 
   const navLinks = [
     { label: "Home", to: "/" },

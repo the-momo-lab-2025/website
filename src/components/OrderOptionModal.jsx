@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { FaWhatsapp } from "react-icons/fa";
 import { SiSwiggy, SiZomato } from "react-icons/si";
 import classNames from "classnames";
+import Ownly from '../assets/icons/ownly.png'
 import { motion, AnimatePresence } from "framer-motion";
 
 export default function OrderOptionsModal({ open, setOpen }) {
@@ -19,8 +20,14 @@ export default function OrderOptionsModal({ open, setOpen }) {
       color: "bg-red-100 hover:bg-red-200",
     },
     {
-      name: "WhatsApp",
-      link: "https://wa.link/m2bwah", // replace with your number
+      name: "Ownly - Lowest Prices",
+      link: "https://ownly.onelink.me/tMlo?deep_link_value=ownlyapp%3A%2F%2Fbrand%2FBR412415",
+      icon: <img  src={Ownly} alt="ownly" />,
+      color: "w-12 h-12 bg-rose-400 hover:bg-rose-600",
+    },
+    {
+      name: "Pick Up Order",
+      link: "https://wa.me/917975644146?text=Hi%20TML01", // replace with your number
       icon: <FaWhatsapp className="w-8 h-8 text-green-500" />,
       color: "bg-green-100 hover:bg-green-200",
     },
