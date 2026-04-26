@@ -8,6 +8,12 @@ import { motion, AnimatePresence } from "framer-motion";
 export default function OrderOptionsModal({ open, setOpen }) {
   const options = [
     {
+      name: "Ownly - Lowest Prices",
+      link: "https://ownly.onelink.me/tMlo?deep_link_value=ownlyapp%3A%2F%2Fbrand%2FBR412415",
+      icon: <img  src={Ownly} alt="ownly" />,
+      color: "w-12 h-12 bg-rose-400 hover:bg-rose-600",
+    },
+    {
       name: "Swiggy",
       link: "https://www.swiggy.com/direct/brand/264594?source=swiggy-direct&subSource=generic",
       icon: <SiSwiggy className="w-8 h-8 text-orange-500" />,
@@ -18,12 +24,6 @@ export default function OrderOptionsModal({ open, setOpen }) {
       link: "https://link.zomato.com/xqzv/rshare?id=5233045430563c8a",
       icon: <SiZomato className="w-8 h-8 text-red-500" />,
       color: "bg-red-100 hover:bg-red-200",
-    },
-    {
-      name: "Ownly - Lowest Prices",
-      link: "https://ownly.onelink.me/tMlo?deep_link_value=ownlyapp%3A%2F%2Fbrand%2FBR412415",
-      icon: <img  src={Ownly} alt="ownly" />,
-      color: "w-12 h-12 bg-rose-400 hover:bg-rose-600",
     },
     {
       name: "Pick Up Order",
